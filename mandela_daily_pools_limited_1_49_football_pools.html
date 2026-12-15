@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mandela Daily Pools Limited — 1–49 Football Pools</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Montserrat', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#091426',
+              900: '#0b1628',
+              800: '#10203a',
+              700: '#1e293b',
+            },
+            gold: {
+              400: '#facc15',
+              500: '#eab308',
+              600: '#f59e0b',
+            },
+            emerald: {
+              500: '#10b981',
+              600: '#059669',
+              row: '#129c68',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #eef2f6;
+      color: #0f172a;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .font-display { font-family: 'Montserrat', sans-serif; }
+
+    /* Hero Editorial Gradient */
+    .hero-overlay {
+      background: linear-gradient(95deg, rgba(9,20,38,0.96) 0%, rgba(9,20,38,0.88) 44%, rgba(6,78,59,0.42) 72%, rgba(9,20,38,0.22) 100%);
+    }
+    .hero-gold-glow {
+      background: radial-gradient(circle at 78% 45%, rgba(245, 158, 11, 0.28) 0%, rgba(234, 179, 8, 0.08) 38%, transparent 68%);
+    }
+
+    /* Full-row selected emerald gradient */
+    .row-selected {
+      background: linear-gradient(90deg, #129c68 0%, #10b981 100%);
+      color: #ffffff;
+    }
+    .row-selected:hover {
+      background: linear-gradient(90deg, #0f8c5c 0%, #0ea572 100%);
+    }
+
+    /* Bottom Retain Banner */
+    .retain-banner-bg {
+      background: linear-gradient(95deg, #0d1b30 0%, #0c3b36 52%, #0d1b30 100%);
+    }
+
+    /* Mini Pools Guide Card */
+    .guide-card-bg {
+      background: linear-gradient(125deg, #0a1728 0%, #0d3a38 58%, #0d5746 100%);
+    }
+
+    /* Pre-footer App Strip */
+    .prefooter-bg {
+      background: linear-gradient(90deg, #0b1628 0%, #0d3a3a 50%, #0b1628 100%);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #e2e8f0; }
+    ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 9999px; }
+
+    /* Hide scrollbar on horizontal navs */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .toast-anim { animation: toastIn 0.2s ease-out forwards; }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/20 selection:text-emerald-900 pb-20 lg:pb-0">
+
+  <!-- ==================== TIER 1 & 2: DARK NAVY HEADER ==================== -->
+  <header class="sticky top-0 z-40 shadow-md">
+    <!-- Tier 1: Top Dark Navy -->
+    <div class="bg-[#0b1628] text-white">
+      <div class="max-w-[1240px] mx-auto px-3 sm:px-4">
+        <!-- Top Micro-Bar (Right Aligned) -->
+        <div class="flex items-center justify-end gap-3 pt-1.5 pb-1 text-[11px] text-slate-300 border-b border-white/[0.06]">
+          <span class="inline-flex items-center gap-1.5 font-medium text-white">
+            <svg class="w-4 h-2.5 rounded-[1.5px] shrink-0" viewBox="0 0 24 16" fill="none">
+              <rect width="8" height="16" fill="#008751"/>
+              <rect x="8" width="8" height="16" fill="#FFFFFF"/>
+              <rect x="16" width="8" height="16" fill="#008751"/>
+            </svg>
+            Nigeria
+          </span>
+          <span class="text-slate-600">|</span>
+          <span class="inline-flex items-center gap-1 tabular-nums">
+            <svg class="w-3 h-3 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span id="live-clock" class="text-slate-200 font-medium">GMT+01:00</span>
+          </span>
+          <span class="text-slate-600 hidden sm:inline">|</span>
+          <span id="live-date" class="hidden sm:inline text-slate-300">Tue 15 Dec 2026</span>
+        </div>
+
+        <!-- Main Header Row -->
+        <div class="py-2.5 flex flex-wrap items-center justify-between gap-3">
+          <!-- Brand Logo -->
+          <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+            <!-- Gold Africa-in-Shield Crest SVG -->
+            <svg class="w-11 h-11 shrink-0 drop-shadow-[0_2px_6px_rgba(234,179,8,0.28)]" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Subtle Laurel Wings -->
+              <path d="M11 36C7 31 6 24 8 17" stroke="#eab308" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+              <path d="M9 29C6.5 27 5.5 24 6 21" stroke="#eab308" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+              <path d="M45 36C49 31 50 24 48 17" stroke="#eab308" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+              <path d="M47 29C49.5 27 50.5 24 50 21" stroke="#eab308" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+              <!-- Outer Shield -->
+              <path d="M28 5L12 11.5V26.5C12 37.5 18.8 46.8 28 51C37.2 46.8 44 37.5 44 26.5V11.5L28 5Z" fill="#0f203b" stroke="#eab308" stroke-width="2.2"/>
+              <path d="M28 8.5L15 13.8V26.2C15 35.4 20.6 43.2 28 47C35.4 43.2 41 35.4 41 26.2V13.8L28 8.5Z" stroke="#eab308" stroke-width="0.8" opacity="0.45"/>
+              <!-- Top Star -->
+              <path d="M28 11.2L29.1 13.5L31.6 13.8L29.8 15.6L30.2 18L28 16.8L25.8 18L26.2 15.6L24.4 13.8L26.9 13.5L28 11.2Z" fill="#facc15"/>
+              <!-- Africa Continent Silhouette -->
+              <path d="M24.2 19.6C26 19.2 28.8 19.3 30.8 20.5C32.2 21.3 33.4 22.8 34.4 24.4C35.2 25.6 35.9 26.4 35.6 27.6C35.2 29.2 33.8 30.8 33.1 32.5C32.4 34.1 32.1 36.2 31.1 37.9C30.2 39.4 28.9 40.9 27.7 40.8C26.5 40.7 26.1 38.9 25.7 37.3C25.3 35.6 25.2 33.8 24.4 32.3C23.5 30.7 21.3 29.9 20.6 28.3C19.8 26.5 20.4 24.1 21.4 22.3C22.2 20.9 23.1 19.9 24.2 19.6Z" fill="#eab308"/>
+            </svg>
+            <div class="leading-none">
+              <div class="font-display font-black text-[20px] sm:text-[22px] tracking-[0.06em] text-[#eab308]">MANDELA</div>
+              <div class="text-[9.5px] font-bold tracking-[0.16em] text-white uppercase mt-0.5">DAILY POOLS LIMITED</div>
+              <div class="text-[8px] font-semibold tracking-[0.14em] text-slate-400 uppercase mt-0.5">1-49 FOOTBALL POOLS</div>
+            </div>
+          </a>
+
+          <!-- Right Inline Auth Form (Desktop) -->
+          <form onsubmit="handleHeaderLogin(event)" class="hidden md:flex items-center gap-2">
+            <div class="flex items-center bg-white rounded-[5px] overflow-hidden h-8 shadow-sm">
+              <span class="px-2 text-[11px] font-bold text-slate-600 bg-slate-100 h-full flex items-center border-r border-slate-200">+234</span>
+              <input id="header-phone" type="tel" placeholder="Mobile Number" class="w-32 px-2 text-[11px] text-slate-900 placeholder-slate-400 focus:outline-none" />
+            </div>
+            <div class="relative flex items-center bg-white rounded-[5px] overflow-hidden h-8 shadow-sm">
+              <input id="header-password" type="password" placeholder="Password" class="w-32 pl-2.5 pr-7 text-[11px] text-slate-900 placeholder-slate-400 focus:outline-none" />
+              <button type="button" onclick="toggleHeaderPassword()" class="absolute right-1.5 text-slate-400 hover:text-slate-600 p-0.5 cursor-pointer" aria-label="Toggle password">
+                <svg id="eye-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <button type="submit" class="h-8 px-4 rounded-[5px] bg-[#f59e0b] hover:bg-[#eab308] text-[#0b1628] font-extrabold text-[11px] tracking-wide transition-colors cursor-pointer">
+              LOGIN
+            </button>
+            <button type="button" onclick="openAuthModal('register')" class="h-8 px-4 rounded-[5px] bg-[#10b981] hover:bg-[#059669] text-white font-extrabold text-[11px] tracking-wide transition-colors cursor-pointer">
+              REGISTER
+            </button>
+          </form>
+
+          <!-- Mobile Auth Buttons -->
+          <div class="flex md:hidden items-center gap-1.5">
+            <button onclick="openAuthModal('login')" class="px-3 py-1.5 rounded bg-[#f59e0b] text-[#0b1628] font-extrabold text-[11px]">LOGIN</button>
+            <button onclick="openAuthModal('register')" class="px-3 py-1.5 rounded bg-[#10b981] text-white font-extrabold text-[11px]">REGISTER</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Primary Dark Nav -->
+    <nav class="bg-[#10203a] border-t border-white/[0.08]">
+      <div class="max-w-[1240px] mx-auto px-3 sm:px-4 flex items-center gap-1 overflow-x-auto no-scrollbar">
+        <button onclick="scrollToSection('coupon-workspace')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Sports</button>
+        <button onclick="scrollToSection('coupon-workspace')" class="px-3 py-2.5 text-[12px] font-bold text-white border-b-2 border-[#10b981] bg-white/[0.04] whitespace-nowrap cursor-pointer">Daily Coupons</button>
+        <button onclick="showToast('Live Results: Coupon #41 settled — 13 Draws (6th Draw Even → Part B 40:1)', 'info')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Live Results</button>
+        <button onclick="openRulesModal()" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Odds &amp; Rules</button>
+        <button onclick="switchSlipTab('calc'); scrollToSection('betslip-panel')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Winnings Calculator</button>
+        <button onclick="openRulesModal()" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">How to Play</button>
+        <button onclick="scrollToSection('retain-banner')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Promotions</button>
+        <button onclick="showToast('Agent Network: Apply at agents@mandelapools.ng', 'info')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">Agent Network</button>
+        <button onclick="scrollToSection('prefooter-app')" class="px-3 py-2.5 text-[12px] font-medium text-slate-300 hover:text-white whitespace-nowrap transition-colors cursor-pointer">App Download</button>
+      </div>
+    </nav>
+
+    <!-- Crisp 2px Gold Divider Line -->
+    <div class="h-[2px] bg-[#eab308] w-full"></div>
+
+    <!-- Tier 3: Secondary White Sub-Nav -->
+    <div class="bg-white border-b border-slate-200">
+      <div class="max-w-[1240px] mx-auto px-3 sm:px-4 flex items-center gap-6 overflow-x-auto no-scrollbar text-[12px]">
+        <button onclick="setFixtureView('list'); scrollToSection('coupon-workspace')" class="py-2 font-bold text-[#059669] border-b-2 border-[#059669] whitespace-nowrap cursor-pointer">Coupons</button>
+        <button onclick="filterByLeague('All'); setFixtureView('list'); scrollToSection('coupon-workspace')" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">Today's 1-49</button>
+        <button onclick="showToast('Advance Fixtures for Coupon #43 open tomorrow at 08:00 WAT.', 'info')" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">Advance Fixtures</button>
+        <button onclick="showToast('Results History: Last 14 daily coupons available.', 'info')" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">Results History</button>
+        <button onclick="openRulesModal()" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">FAQ</button>
+        <button onclick="openRulesModal()" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">Rules</button>
+        <button onclick="switchSlipTab('calc'); scrollToSection('betslip-panel')" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">Calculate</button>
+        <button onclick="showToast('More Games: Treble Chance & Away Wins coming in Phase 2.', 'info')" class="py-2 font-medium text-slate-600 hover:text-navy-900 whitespace-nowrap transition-colors cursor-pointer">More Games</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTAINER (MAX 1240px) ==================== -->
+  <main id="top" class="max-w-[1240px] mx-auto px-3 sm:px-4 py-3.5 space-y-3.5">
+
+    <!-- ==================== TOP 3-COLUMN HERO ROW ==================== -->
+    <section class="grid grid-cols-1 lg:grid-cols-[210px_1fr_265px] gap-[14px] items-stretch">
+      <!-- Left Card: Popular -->
+      <aside class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm overflow-hidden flex flex-col">
+        <div class="px-3.5 py-2.5 border-b border-slate-100">
+          <h2 class="text-[13px] font-extrabold text-[#0b1628]">Popular</h2>
+        </div>
+        <ul class="divide-y divide-slate-100 text-[12px] font-medium text-slate-700 flex-1">
+          <li>
+            <button onclick="filterByLeague('All'); setFixtureView('list'); scrollToSection('coupon-workspace')" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>Today's Coupon #42</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+          <li>
+            <button onclick="filterByLeague('Premier League'); setFixtureView('list'); scrollToSection('coupon-workspace')" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>English Premier League</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+          <li>
+            <button onclick="filterByLeague('Saudi Div 2'); setFixtureView('list'); scrollToSection('coupon-workspace')" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>Saudi Div 2</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+          <li>
+            <button onclick="setFixtureView('grid'); scrollToSection('coupon-workspace')" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>1-49 Number Grid</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+          <li>
+            <button onclick="showToast('Advance Coupons for #43 open tomorrow at 08:00 WAT.', 'info')" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>Advance Coupons</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+          <li>
+            <button onclick="openRulesModal()" class="w-full px-3.5 py-2.5 flex items-center justify-between hover:bg-slate-50 hover:text-[#059669] transition-colors cursor-pointer">
+              <span>Calculators &amp; Rules</span><span class="text-[#10b981] font-bold">›</span>
+            </button>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Center: Real Photography Editorial Hero Banner -->
+      <div class="relative rounded-xl overflow-hidden min-h-[225px] bg-[#091426] shadow-md border border-slate-800/80 flex flex-col justify-between p-5 sm:px-6 sm:py-5">
+        <!-- Real Football Action Background Image -->
+        <img
+          id="hero-slide-img"
+          src="https://ssl.gstatic.com/onebox/media/sports/videos/vita/3pOVTE373vBAlVX6_768x432.jpg"
+          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1690663245372-429a9fe2f1b7?auto=format&fit=crop&w=1200&q=85';"
+          alt="Football action"
+          class="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500"
+        />
+        <!-- Editorial Gradient Overlay -->
+        <div class="absolute inset-0 hero-overlay"></div>
+        <!-- Subtle Golden Trophy Glow on Right -->
+        <div class="absolute inset-0 hero-gold-glow pointer-events-none"></div>
+
+        <!-- Left Typography Content -->
+        <div class="relative z-10 max-w-[330px] space-y-1">
+          <div class="text-[11px] font-extrabold tracking-[0.14em] text-[#eab308] uppercase">MANDELA DAILY POOLS</div>
+          <h1 class="font-display font-black text-[26px] sm:text-[31px] leading-[1.06] text-white tracking-tight">
+            TODAY'S 1-49
+            <span class="block text-[#f59e0b]">COUPON #42</span>
+          </h1>
+          <div class="pt-1.5 space-y-0.5 text-[11px] font-bold text-slate-100 leading-snug">
+            <p>THE DRAWS ARE IN YOUR HANDS!</p>
+            <p class="text-slate-200">• BET A NAP</p>
+            <p class="text-slate-200">• RETAIN FOR 6 &amp; 12 DAYS</p>
+          </div>
+        </div>
+
+        <!-- Bottom Countdown Pill + Carousel Dots -->
+        <div class="relative z-10 mt-3 flex flex-wrap items-center justify-between gap-2">
+          <div class="inline-flex items-center gap-1.5 bg-[#f59e0b] text-[#0b1628] px-3 py-1 rounded-full font-extrabold text-[11px] shadow-md tabular-nums">
+            <span>CLOSING IN:</span>
+            <span id="coupon-countdown" class="font-black">04h : 18m : 42s</span>
+          </div>
+          <!-- 5 Clickable Dots -->
+          <div id="hero-dots" class="flex items-center gap-1.5 mx-auto sm:mx-0">
+            <button onclick="setHeroSlide(0)" class="w-2 h-2 rounded-full bg-white transition-all cursor-pointer" aria-label="Slide 1"></button>
+            <button onclick="setHeroSlide(1)" class="w-1.5 h-1.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer" aria-label="Slide 2"></button>
+            <button onclick="setHeroSlide(2)" class="w-1.5 h-1.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer" aria-label="Slide 3"></button>
+            <button onclick="setHeroSlide(0)" class="w-1.5 h-1.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer" aria-label="Slide 4"></button>
+            <button onclick="setHeroSlide(1)" class="w-1.5 h-1.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer" aria-label="Slide 5"></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Card: Instant Registration -->
+      <div class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm p-4 flex flex-col justify-between">
+        <div>
+          <h2 class="text-[14px] font-extrabold text-[#0b1628]">Instant Registration</h2>
+          <p class="text-[11.5px] text-slate-500 mt-1 mb-3.5 leading-snug">Make a Deposit and Start Playing Today!</p>
+          <form onsubmit="handleInstantRegister(event)" class="space-y-2.5">
+            <div class="flex items-center border border-slate-300 rounded-md overflow-hidden h-9 focus-within:border-[#10b981] focus-within:ring-2 focus-within:ring-emerald-500/15">
+              <span class="px-2.5 text-[11px] font-bold text-slate-600 bg-slate-50 h-full flex items-center border-r border-slate-200">+234</span>
+              <input id="instant-phone" type="tel" required placeholder="Mobile Number" class="w-full h-full px-2.5 text-[12px] text-slate-900 placeholder-slate-400 focus:outline-none" />
+            </div>
+            <button type="submit" class="w-full h-9 rounded-md bg-[#10b981] hover:bg-[#059669] text-white font-bold text-[12px] shadow-sm transition-colors cursor-pointer">
+              Register &amp; Play Now
+            </button>
+          </form>
+        </div>
+        <p class="text-[10.5px] text-slate-400 leading-relaxed mt-3 pt-2.5 border-t border-slate-100">
+          A booking code lets you share or load a betslip across any device.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== RULES STRIP BANNER ==================== -->
+    <section class="bg-[#fffbeb] border-[1.5px] border-[#eab308] rounded-xl px-4 sm:px-5 py-3.5 shadow-sm">
+      <div class="text-center text-[12.5px] sm:text-[13px] font-extrabold text-[#0b1628] pb-2.5 border-b border-[#fde68a]">
+        RULE: 6th Draw is EVEN → PART B applies
+        <span class="mx-2 text-amber-500 font-normal">|</span>
+        6th Draw is ODD → PART A applies
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2.5 text-[11.5px] text-slate-800 leading-relaxed">
+        <div>
+          <div class="font-extrabold text-[#0b1628]">PART A (6th Draw Odd)</div>
+          <div>1-12 Draws: 40 to 1</div>
+          <div>13-14 Draws: 20 to 1</div>
+          <div>15-17 Draws: 10 to 1</div>
+        </div>
+        <div class="md:border-l md:border-[#fde68a] md:pl-4">
+          <div class="font-extrabold text-[#0b1628]">PART B (6th Draw Even)</div>
+          <div>1-14 Draws: 40 to 1</div>
+          <div>15-17 Draws: 20 to 1</div>
+          <div>18+ Draws: 10 to 1</div>
+        </div>
+        <div class="md:border-l md:border-[#fde68a] md:pl-4">
+          <div class="font-extrabold text-[#0b1628]">NAP (3 from 3: 1 Line)</div>
+          <div>• Perm 3 from 4 (4 lines) up to 3 from 10 (120 lines)</div>
+          <div>• Retain for 6 or 12 days</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MAIN 2-COLUMN WORKSPACE (1fr | 310px) ==================== -->
+    <section id="coupon-workspace" class="grid grid-cols-1 lg:grid-cols-[1fr_310px] gap-4 items-start">
+
+      <!-- LEFT COLUMN: COUPON CARDS & BOTTOM BANNER -->
+      <div class="space-y-4 min-w-0">
+
+        <!-- CARD 1: 1-49 DAILY POOLS HIGHLIGHTS (MATCHES 01-15) -->
+        <div class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm overflow-hidden">
+          <!-- Top Bar -->
+          <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#10b981]"></span>
+              <h2 class="text-[14px] font-extrabold text-[#0b1628]">1-49 Daily Pools Highlights</h2>
+            </div>
+            <div class="flex items-center gap-3 text-[11px] font-semibold text-slate-500">
+              <button onclick="window.print()" class="inline-flex items-center gap-1 hover:text-navy-900 cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print
+              </button>
+              <button onclick="showToast('Coupon #42 fixtures & odds synced.', 'success')" class="inline-flex items-center gap-1 hover:text-navy-900 cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
+                Refresh
+              </button>
+            </div>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="px-4 py-2.5 bg-slate-50/70 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <!-- Segmented View Toggle -->
+            <div class="flex items-center gap-1.5">
+              <button id="btn-view-list" onclick="setFixtureView('list')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-bold bg-[#10b981] text-white shadow-sm cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+                Fixture List (1-49)
+              </button>
+              <button id="btn-view-grid" onclick="setFixtureView('grid')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                1-49 Number Grid View
+              </button>
+            </div>
+
+            <!-- Search & Dropdowns -->
+            <div class="flex flex-wrap items-center gap-1.5">
+              <div class="relative">
+                <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                <input id="fixture-search" type="text" oninput="renderFixtures()" placeholder="Search team..." class="w-36 sm:w-44 h-8 pl-8 pr-2.5 bg-white border border-slate-200 rounded-md text-[11.5px] text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#10b981]" />
+              </div>
+              <select id="league-select" onchange="filterByLeague(this.value)" class="h-8 px-2 bg-white border border-slate-200 rounded-md text-[11.5px] font-medium text-slate-700 focus:outline-none focus:border-[#10b981]">
+                <option value="All">All Leagues</option>
+                <option value="Saudi Div 2">Saudi Div 2</option>
+                <option value="Premier League">Premier League</option>
+                <option value="La Liga">La Liga</option>
+                <option value="Serie A">Serie A</option>
+              </select>
+              <select id="sort-select" onchange="renderFixtures()" class="h-8 px-2 bg-white border border-slate-200 rounded-md text-[11.5px] font-medium text-slate-700 focus:outline-none focus:border-[#10b981]">
+                <option value="no">Pool No.</option>
+                <option value="time">Kickoff</option>
+                <option value="selected">Selected First</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- League Quick-Filter Tabs with SVG Country Flags -->
+          <div id="league-tabs-primary" class="px-4 border-b border-slate-200 flex items-center gap-4 overflow-x-auto no-scrollbar text-[11.5px] bg-white">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- VIEW 1: HIGH-DENSITY FIXTURE TABLE (01-15) -->
+          <div id="fixture-list-view" class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="text-[10.5px] font-semibold text-slate-400 border-b border-slate-200 bg-slate-50/40">
+                  <th class="py-2 pl-3.5 pr-1.5 w-10">No.</th>
+                  <th class="py-2 px-1.5 hidden sm:table-cell w-20">ID</th>
+                  <th class="py-2 px-1.5 w-14">Time</th>
+                  <th class="py-2 px-2 text-center">Home &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Away</th>
+                  <th class="py-2 px-2 hidden md:table-cell w-28">League</th>
+                  <th class="py-2 pl-2 pr-3.5 text-right w-40">Draw Selection</th>
+                </tr>
+              </thead>
+              <tbody id="fixtures-body-primary" class="divide-y divide-[#edf2f7] text-[12px] tabular-nums">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- VIEW 2: 1-49 NUMBER GRID VIEW -->
+          <div id="fixture-grid-view" class="hidden p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-[12px]">
+              <span class="text-slate-600">Tap any pool number (<strong class="text-navy-900">01–49</strong>) to toggle your draw pick (max 10).</span>
+              <span id="grid-hover-info" class="text-[11px] font-semibold text-[#059669] bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-md">Hover a number to inspect fixture</span>
+            </div>
+            <div id="number-grid-container" class="grid grid-cols-7 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: COMPLETE 1-49 COUPON (MATCHES 16 TO 49) -->
+        <div id="fixture-secondary-card" class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm overflow-hidden">
+          <div class="px-4 py-3 border-b border-slate-100 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#10b981]"></span>
+              <h3 class="text-[14px] font-extrabold text-[#0b1628]">Complete 1-49 Coupon (Matches 16 to 49)</h3>
+            </div>
+            <span id="secondary-count-badge" class="text-[11px] font-semibold text-slate-400">Matches 16–30</span>
+          </div>
+
+          <!-- Secondary League Tabs -->
+          <div id="league-tabs-secondary" class="px-4 border-b border-slate-200 flex items-center gap-4 overflow-x-auto no-scrollbar text-[11.5px] bg-white">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <tbody id="fixtures-body-secondary" class="divide-y divide-[#edf2f7] text-[12px] tabular-nums">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="py-3 px-4 bg-slate-50/70 border-t border-slate-100 text-center">
+            <button id="toggle-all-fixtures-btn" onclick="toggleAllFixtures()" class="px-5 py-1.5 rounded-lg bg-[#e2e8f0] hover:bg-slate-300 text-[#0b1628] text-[12px] font-bold transition-colors cursor-pointer">
+              View All 49 Fixtures
+            </button>
+          </div>
+        </div>
+
+        <!-- BOTTOM RETAIN PROMO BANNER -->
+        <div id="retain-banner" class="retain-banner-bg border-[1.5px] border-[#eab308] rounded-xl px-5 py-4 sm:px-6 sm:py-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-md overflow-hidden relative">
+          <div class="relative z-10 space-y-1 text-center sm:text-left">
+            <h3 class="font-display font-black text-[15px] sm:text-[18px] text-[#eab308] tracking-tight leading-snug">
+              MANDELA 1-49 POOLS • 6 &amp; 12 DAY RETAIN SPECIAL
+            </h3>
+            <p class="text-[11.5px] sm:text-[12.5px] font-bold text-white tracking-wide">
+              SET YOUR NAP ONCE, PLAY FOR UP TO 12 DAYS AUTOMATICALLY!
+            </p>
+          </div>
+
+          <!-- Crisp Angled Layered Slip + 12-Day Calendar Graphic -->
+          <div onclick="setRetainDays(12); scrollToSection('betslip-panel'); showToast('Retain 12 Days activated on your slip!', 'success')" class="relative shrink-0 w-[185px] h-[74px] cursor-pointer group select-none">
+            <!-- Mini Betting Pools Slip Card (Left/Front) -->
+            <div class="absolute left-0 top-1 w-[94px] bg-white rounded-lg shadow-lg border border-slate-200 p-1.5 -rotate-6 group-hover:-rotate-3 transition-transform z-20">
+              <div class="bg-[#0b1628] text-[#eab308] text-[6.5px] font-black text-center py-0.5 rounded-sm tracking-wider">BETTING POOLS</div>
+              <div class="mt-1 space-y-0.5 text-[6px] font-bold text-slate-700 px-0.5">
+                <div class="flex justify-between"><span>3 from 5</span><span class="text-emerald-600">10 Lines</span></div>
+                <div class="flex justify-between text-slate-400"><span>Retain</span><span class="text-amber-600">12 Days</span></div>
+                <div class="h-1 bg-emerald-100 rounded-full overflow-hidden mt-1"><div class="w-3/4 h-full bg-[#10b981]"></div></div>
+              </div>
+            </div>
+            <!-- 12-Day Orange-Header Calendar Card (Right/Back) -->
+            <div class="absolute right-0 top-0 w-[96px] bg-white rounded-lg shadow-lg border border-slate-200 overflow-hidden rotate-6 group-hover:rotate-3 transition-transform z-10">
+              <div class="bg-[#f59e0b] text-[#0b1628] text-[6.5px] font-black text-center py-0.5 tracking-wider">12-DAY RETAIN</div>
+              <div class="p-1.5 grid grid-cols-4 gap-1 text-[6.5px] font-bold text-center text-slate-600">
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-emerald-100 text-emerald-700 rounded-sm">✓</span>
+                <span class="bg-slate-100 rounded-sm">7</span>
+                <span class="bg-slate-100 rounded-sm">8</span>
+                <span class="bg-slate-100 rounded-sm">9</span>
+                <span class="bg-slate-100 rounded-sm">10</span>
+                <span class="bg-slate-100 rounded-sm">11</span>
+                <span class="bg-amber-100 text-amber-800 rounded-sm">12</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDEBAR (310px Sticky) -->
+      <aside id="betslip-panel" class="space-y-4 lg:sticky lg:top-[132px]">
+
+        <!-- CARD 1: BETSLIP & CALCULATOR -->
+        <div class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm overflow-hidden">
+          <div class="px-4 py-2.5 border-b border-slate-100">
+            <h2 class="text-[12.5px] font-extrabold text-[#0b1628] tracking-wide uppercase">BETSLIP &amp; CALCULATOR</h2>
+          </div>
+
+          <!-- Tabs -->
+          <div class="grid grid-cols-2 border-b border-slate-200 text-[11.5px] font-extrabold">
+            <button id="tab-slip" onclick="switchSlipTab('slip')" class="py-2.5 text-center text-[#059669] border-b-2 border-[#10b981] bg-emerald-50/30 cursor-pointer">
+              POOL SLIP
+            </button>
+            <button id="tab-calc" onclick="switchSlipTab('calc')" class="py-2.5 text-center text-slate-500 hover:text-navy-900 border-b-2 border-transparent cursor-pointer">
+              WINNINGS CALC
+            </button>
+          </div>
+
+          <!-- TAB 1: POOL SLIP -->
+          <div id="panel-slip" class="p-3.5 space-y-3 text-[12px]">
+            <!-- Selection Bar -->
+            <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-md px-2.5 py-1.5">
+              <div id="selection-summary-line" class="font-bold text-[#0b1628] text-[11.5px] truncate">
+                5 Selections: 01, 03, 05, 07, 09
+              </div>
+              <button onclick="clearSelections()" class="text-[10.5px] font-semibold text-rose-500 hover:underline ml-2 shrink-0 cursor-pointer">Clear</button>
+            </div>
+
+            <!-- Permutation Options -->
+            <div class="space-y-1.5">
+              <div class="text-[11px] font-bold text-slate-600">Permutation Options</div>
+              <div id="perm-options-list" class="space-y-1.5 text-[11.5px]">
+                <!-- Dynamically rendered by JS -->
+              </div>
+              <p class="text-[10px] text-slate-400 leading-snug pt-0.5">
+                Perm lines guide: 3/4=4, 3/5=10, 3/6=20, 3/7=35, 3/8=56, 3/9=84, 3/10=120
+              </p>
+            </div>
+
+            <!-- Retain Days Options -->
+            <div class="space-y-1.5 pt-1 border-t border-slate-100">
+              <div class="text-[11px] font-bold text-slate-600">Retain Days Options</div>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button id="retain-1" onclick="setRetainDays(1)" class="py-1.5 rounded-md border text-[11px] font-bold transition-all cursor-pointer">Single Day</button>
+                <button id="retain-6" onclick="setRetainDays(6)" class="py-1.5 rounded-md border text-[11px] font-bold transition-all cursor-pointer">Retain 6 Days</button>
+                <button id="retain-12" onclick="setRetainDays(12)" class="py-1.5 rounded-md border text-[11px] font-bold transition-all cursor-pointer">Retain 12 Days</button>
+              </div>
+            </div>
+
+            <!-- Financial Rows -->
+            <div class="space-y-1.5 pt-2 border-t border-slate-100 text-[11.5px] tabular-nums">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Stake per Line:</span>
+                <div class="flex items-center border border-slate-300 rounded px-2 h-7 w-24 bg-white focus-within:border-[#10b981]">
+                  <span class="text-slate-500 font-bold mr-1">₦</span>
+                  <input id="stake-input" type="number" min="10" step="10" value="100" oninput="updateBetslip()" class="w-full text-right font-extrabold text-[#0b1628] focus:outline-none" />
+                </div>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Total Lines:</span>
+                <span id="summary-lines" class="font-bold text-[#0b1628]">10 lines</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Duration:</span>
+                <span id="summary-duration" class="font-bold text-[#0b1628]">6 Days (Retain)</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Total Stake:</span>
+                <span id="summary-total-stake" class="font-extrabold text-[#0b1628]">₦6,000</span>
+              </div>
+              <div class="flex items-center justify-between pt-1 border-t border-slate-100">
+                <span class="font-semibold text-slate-600">Est. Return (40:1):</span>
+                <span id="summary-est-return" class="font-black text-[15px] text-[#0b1628]">₦240,000</span>
+              </div>
+            </div>
+
+            <!-- Place Bet CTA -->
+            <button id="place-bet-btn" onclick="openTicketModal()" class="w-full py-2.5 rounded-lg bg-[#10b981] hover:bg-[#059669] disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-extrabold text-[12.5px] tracking-wide shadow-sm transition-colors cursor-pointer">
+              PLACE BET: ₦6,000
+            </button>
+
+            <!-- Booking Code -->
+            <div class="pt-2.5 border-t border-slate-100 space-y-2">
+              <div class="flex items-center justify-between text-[11.5px]">
+                <span class="text-slate-500">Booking Code: <strong id="generated-booking-code" class="text-[#0b1628] font-mono">MND-5X49P</strong></span>
+                <button onclick="copyBookingCode()" class="px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 border border-slate-200 text-[10px] font-bold text-slate-700 cursor-pointer">COPY</button>
+              </div>
+              <div>
+                <div class="text-[10.5px] font-bold text-slate-600 mb-1">Enter Booking Code</div>
+                <div class="flex gap-1.5">
+                  <input id="load-booking-input" type="text" placeholder="Enter Booking Code" class="flex-1 h-8 px-2.5 border border-slate-200 rounded-md text-[11.5px] font-mono uppercase focus:outline-none focus:border-[#10b981]" />
+                  <button onclick="loadBookingCode()" class="px-3 h-8 rounded-md bg-[#10b981] hover:bg-[#059669] text-white text-[11px] font-bold cursor-pointer">LOAD</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: WINNINGS CALCULATOR -->
+          <div id="panel-calc" class="hidden p-3.5 space-y-3 text-[11.5px] tabular-nums">
+            <div class="grid grid-cols-2 gap-2.5">
+              <div>
+                <label class="block text-[10.5px] font-bold text-slate-600 mb-1">Picks (3–10)</label>
+                <select id="calc-selections" onchange="updateCalculator()" class="w-full h-8 px-2 border border-slate-200 rounded-md font-bold text-[#0b1628] bg-white">
+                  <option value="3">3 (1 line)</option>
+                  <option value="4">4 (4 lines)</option>
+                  <option value="5" selected>5 (10 lines)</option>
+                  <option value="6">6 (20 lines)</option>
+                  <option value="7">7 (35 lines)</option>
+                  <option value="8">8 (56 lines)</option>
+                  <option value="9">9 (84 lines)</option>
+                  <option value="10">10 (120 lines)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10.5px] font-bold text-slate-600 mb-1">Draws Hit</label>
+                <select id="calc-hits" onchange="updateCalculator()" class="w-full h-8 px-2 border border-slate-200 rounded-md font-bold text-[#0b1628] bg-white"></select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <div>
+                <label class="block text-[10.5px] font-bold text-slate-600 mb-1">Total Coupon Draws</label>
+                <input id="calc-total-draws" type="number" min="1" max="24" value="13" oninput="updateCalculator()" class="w-full h-8 px-2.5 border border-slate-200 rounded-md font-bold text-[#0b1628]" />
+              </div>
+              <div>
+                <label class="block text-[10.5px] font-bold text-slate-600 mb-1">Stake / Line (₦)</label>
+                <input id="calc-stake" type="number" min="10" step="10" value="100" oninput="updateCalculator()" class="w-full h-8 px-2.5 border border-slate-200 rounded-md font-bold text-[#0b1628]" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-[10.5px] font-bold text-slate-600 mb-1">6th Draw Parity</label>
+              <div class="grid grid-cols-2 gap-2">
+                <button id="calc-parity-odd" onclick="setCalcParity('odd')" class="py-1.5 rounded-md border font-bold text-[11px] cursor-pointer">Odd → Part A</button>
+                <button id="calc-parity-even" onclick="setCalcParity('even')" class="py-1.5 rounded-md border font-bold text-[11px] cursor-pointer">Even → Part B</button>
+              </div>
+            </div>
+
+            <div class="bg-[#0b1628] text-white rounded-lg p-3 space-y-1.5">
+              <div class="flex justify-between text-slate-300">
+                <span>Winning Lines C(k,3):</span>
+                <span id="calc-win-lines" class="font-bold text-white">4 lines</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span>Active Odds:</span>
+                <span id="calc-active-odds" class="font-bold text-[#eab308]">Part B • 40 to 1</span>
+              </div>
+              <div class="pt-1.5 border-t border-slate-700 flex justify-between items-center">
+                <span class="font-bold">Total Payout:</span>
+                <span id="calc-payout" class="text-[16px] font-black text-[#10b981]">₦16,000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: MINI POOLS GUIDE VISUAL CARD -->
+        <div onclick="openRulesModal()" class="guide-card-bg rounded-xl border border-slate-800 p-4 h-[116px] relative overflow-hidden cursor-pointer group shadow-md flex items-center">
+          <div class="relative z-10 max-w-[165px]">
+            <div class="font-display font-extrabold text-[13.5px] text-white leading-tight group-hover:text-[#eab308] transition-colors">
+              Mini Pools Guide:
+              <span class="block text-emerald-300 font-bold text-[12px] mt-0.5">How Part A/B Works</span>
+            </div>
+          </div>
+
+          <!-- Curved Golden Arrow SVG -->
+          <svg class="absolute left-[138px] top-[24px] w-12 h-12 text-[#eab308] z-10 pointer-events-none" viewBox="0 0 60 60" fill="none">
+            <path d="M8 12C22 8 38 14 44 28" stroke="#eab308" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M38 26L45 30L46 22" stroke="#eab308" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+          <!-- Realistic Tilted Miniature Smartphone Frame -->
+          <div class="absolute -right-2 -bottom-4 w-[96px] h-[120px] bg-[#0b1628] rounded-[14px] border-[3px] border-slate-600 shadow-2xl rotate-[14deg] group-hover:rotate-[10deg] transition-transform p-1.5">
+            <div class="w-6 h-1 bg-slate-700 rounded-full mx-auto mb-1"></div>
+            <div class="bg-white rounded-[8px] h-full p-1.5 space-y-1">
+              <div class="bg-[#10b981] text-white text-[5.5px] font-black px-1 py-0.5 rounded-sm text-center">PART A / B</div>
+              <div class="h-1.5 bg-slate-200 rounded w-full"></div>
+              <div class="h-1.5 bg-emerald-200 rounded w-4/5"></div>
+              <div class="grid grid-cols-2 gap-0.5 pt-0.5">
+                <div class="bg-amber-100 text-[5px] font-bold text-amber-800 text-center py-0.5 rounded-sm">40:1</div>
+                <div class="bg-emerald-100 text-[5px] font-bold text-emerald-800 text-center py-0.5 rounded-sm">20:1</div>
+              </div>
+              <div class="h-1.5 bg-slate-100 rounded w-3/4"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: RECENT GRAND WINNERS -->
+        <div class="bg-white rounded-xl border border-[#dbe2ea] shadow-sm overflow-hidden">
+          <div class="px-4 py-2.5 border-b border-slate-100">
+            <h3 class="text-[12px] font-extrabold uppercase tracking-wide text-[#0b1628]">RECENT GRAND WINNERS</h3>
+          </div>
+          <ul class="divide-y divide-slate-100 text-[11.5px] tabular-nums">
+            <li class="px-4 py-2.5 flex items-start justify-between">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#10b981] mt-1.5 shrink-0"></span>
+                <div>
+                  <div class="font-extrabold text-[#059669]">₦240,000</div>
+                  <div class="text-[10.5px] text-slate-500">0803****412</div>
+                  <div class="text-[10px] text-slate-400">Perm 3 from 5</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-slate-400">2 mins ago</span>
+            </li>
+            <li class="px-4 py-2.5 flex items-start justify-between">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#10b981] mt-1.5 shrink-0"></span>
+                <div>
+                  <div class="font-extrabold text-[#059669]">₦40,000</div>
+                  <div class="text-[10.5px] text-slate-500">0706****921</div>
+                  <div class="text-[10px] text-slate-400">NAP</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-slate-400">7 mins ago</span>
+            </li>
+            <li class="px-4 py-2.5 flex items-start justify-between">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#10b981] mt-1.5 shrink-0"></span>
+                <div>
+                  <div class="font-extrabold text-[#059669]">₦160,000</div>
+                  <div class="text-[10.5px] text-slate-500">0814****532</div>
+                  <div class="text-[10px] text-slate-400">Perm 3 from 4</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-slate-400">15 mins ago</span>
+            </li>
+            <li class="px-4 py-2.5 flex items-start justify-between">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#10b981] mt-1.5 shrink-0"></span>
+                <div>
+                  <div class="font-extrabold text-[#059669]">₦320,000</div>
+                  <div class="text-[10.5px] text-slate-500">0905****118</div>
+                  <div class="text-[10px] text-slate-400">Perm 3 from 6</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-slate-400">22 mins ago</span>
+            </li>
+            <li class="px-4 py-2.5 flex items-start justify-between">
+              <div class="flex items-start gap-2">
+                <span class="w-2 h-2 rounded-full bg-[#10b981] mt-1.5 shrink-0"></span>
+                <div>
+                  <div class="font-extrabold text-[#059669]">₦84,000</div>
+                  <div class="text-[10.5px] text-slate-500">0802****734</div>
+                  <div class="text-[10px] text-slate-400">Perm 3 from 5</div>
+                </div>
+              </div>
+              <span class="text-[10px] text-slate-400">31 mins ago</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- ==================== PRE-FOOTER MOBILE APP STRIP ==================== -->
+  <div id="prefooter-app" class="prefooter-bg mt-8 py-3.5 px-4 text-center">
+    <p class="max-w-[1240px] mx-auto text-[11px] sm:text-[12.5px] font-extrabold tracking-[0.06em] text-white uppercase">
+      MANDELA DAILY POOLS MOBILE APP &nbsp;•&nbsp; DOWNLOAD FOR ANDROID &amp; IOS &nbsp;•&nbsp; FAST WITHDRAWALS &amp; LIVE RESULTS
+    </p>
+  </div>
+  <!-- Crisp 2px Gold Divider -->
+  <div class="h-[2px] bg-[#eab308] w-full"></div>
+
+  <!-- ==================== EXACT 5-COLUMN DARK NAVY FOOTER ==================== -->
+  <footer class="bg-[#091426] text-slate-300">
+    <div class="max-w-[1240px] mx-auto px-4 pt-10 pb-8">
+      <!-- 5-Column Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 text-[11.5px]">
+        <!-- Col 1: Brand -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <svg class="w-9 h-9 shrink-0" viewBox="0 0 56 56" fill="none">
+              <path d="M28 5L12 11.5V26.5C12 37.5 18.8 46.8 28 51C37.2 46.8 44 37.5 44 26.5V11.5L28 5Z" fill="#0f203b" stroke="#eab308" stroke-width="2.2"/>
+              <path d="M28 11.2L29.1 13.5L31.6 13.8L29.8 15.6L30.2 18L28 16.8L25.8 18L26.2 15.6L24.4 13.8L26.9 13.5L28 11.2Z" fill="#facc15"/>
+              <path d="M24.2 19.6C26 19.2 28.8 19.3 30.8 20.5C32.2 21.3 33.4 22.8 34.4 24.4C35.2 25.6 35.9 26.4 35.6 27.6C35.2 29.2 33.8 30.8 33.1 32.5C32.4 34.1 32.1 36.2 31.1 37.9C30.2 39.4 28.9 40.9 27.7 40.8C26.5 40.7 26.1 38.9 25.7 37.3C25.3 35.6 25.2 33.8 24.4 32.3C23.5 30.7 21.3 29.9 20.6 28.3C19.8 26.5 20.4 24.1 21.4 22.3C22.2 20.9 23.1 19.9 24.2 19.6Z" fill="#eab308"/>
+            </svg>
+            <div class="leading-none">
+              <div class="font-display font-black text-[16px] tracking-[0.06em] text-[#eab308]">MANDELA</div>
+              <div class="text-[8.5px] font-bold tracking-[0.14em] text-white uppercase mt-0.5">DAILY POOLS LIMITED</div>
+            </div>
+          </div>
+          <p class="text-slate-400 leading-relaxed text-[11px]">
+            Nigeria's Trusted 1-49 Football Pools Promoter
+          </p>
+        </div>
+
+        <!-- Col 2: About Us -->
+        <div>
+          <h4 class="font-bold text-white text-[12px] mb-3">About Us</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><button onclick="openRulesModal()" class="hover:text-white transition-colors cursor-pointer">About Us</button></li>
+            <li><button onclick="showToast('Terms & Conditions ready for legal copy.', 'info')" class="hover:text-white transition-colors cursor-pointer">Terms &amp; Conditions</button></li>
+            <li><button onclick="openRulesModal()" class="hover:text-white transition-colors cursor-pointer">Responsible Gaming</button></li>
+            <li><button onclick="showToast('Privacy Policy ready for compliance.', 'info')" class="hover:text-white transition-colors cursor-pointer">Privacy Policy</button></li>
+            <li><button onclick="openRulesModal()" class="hover:text-white transition-colors cursor-pointer">Rules &amp; Regulations</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Game Guides -->
+        <div>
+          <h4 class="font-bold text-white text-[12px] mb-3">Game Guides</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li><button onclick="switchSlipTab('calc'); scrollToSection('betslip-panel')" class="hover:text-white transition-colors cursor-pointer">Winnings Calculator</button></li>
+            <li><button onclick="openRulesModal()" class="hover:text-white transition-colors cursor-pointer">Permutation Chart</button></li>
+            <li><button onclick="showToast('Results History available for last 14 coupons.', 'info')" class="hover:text-white transition-colors cursor-pointer">Results History</button></li>
+            <li><button onclick="scrollToSection('prefooter-app')" class="hover:text-white transition-colors cursor-pointer">Mobile App</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Us -->
+        <div>
+          <h4 class="font-bold text-white text-[12px] mb-3">Contact Us</h4>
+          <ul class="space-y-2 text-slate-400">
+            <li>Customer Care:<br><span class="text-slate-200 font-medium">+234 800 000 0000</span></li>
+            <li><button onclick="showToast('WhatsApp Support: +234 800 000 0000', 'info')" class="hover:text-emerald-400 transition-colors cursor-pointer">WhatsApp Support</button></li>
+            <li><button onclick="showToast('Agent Registration: agents@mandelapools.ng', 'info')" class="hover:text-white transition-colors cursor-pointer">Agent Registration</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: License & Legal -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-white text-[12px]">License &amp; Legal</h4>
+          <p class="text-slate-400 leading-relaxed text-[11px]">
+            Licensed by Delta State Internal Revenue Service (DSIRS) • Pools Promoter License No. DSIRS/PPL/2026/04. Regulated pools promoter operations.
+          </p>
+          <div class="flex items-center gap-2.5 pt-1">
+            <span class="w-7 h-7 rounded-full border-[1.5px] border-[#eab308] text-[#eab308] font-extrabold text-[10px] flex items-center justify-center shrink-0">18+</span>
+            <div class="leading-tight">
+              <div class="text-white font-bold text-[11px]">Responsible Gaming</div>
+              <div class="text-[10px] text-slate-400">Betting can be addictive. Play responsibly.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Authentic Custom Inline SVG Nigerian Payment Logos Row -->
+      <div class="mt-9 pt-6 border-t border-white/[0.08] flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+        <!-- 1. Paystack -->
+        <div class="inline-flex items-center gap-1.5" title="Paystack">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="3" width="20" height="3.2" rx="1.6" fill="#00C3F7"/>
+            <rect x="2" y="8.4" width="20" height="3.2" rx="1.6" fill="#00C3F7"/>
+            <rect x="2" y="13.8" width="20" height="3.2" rx="1.6" fill="#00C3F7"/>
+            <rect x="2" y="19.2" width="12" height="3.2" rx="1.6" fill="#00C3F7"/>
+          </svg>
+          <span class="font-extrabold text-white text-[14px] tracking-tight">paystack</span>
+        </div>
+
+        <!-- 2. Verve -->
+        <div class="inline-flex items-center gap-1" title="Verve">
+          <svg class="w-5 h-5" viewBox="0 0 28 24" fill="none">
+            <circle cx="11" cy="12" r="8" fill="#E11D48"/>
+            <path d="M13 6.5C16.5 7 19.5 9.5 20.5 13C18 11 15.5 10.5 12 11.5L13 6.5Z" fill="#2563EB"/>
+            <path d="M8 10L11 16L15 8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="font-extrabold italic text-white text-[14px] tracking-tight">Verve</span>
+        </div>
+
+        <!-- 3. Mastercard -->
+        <div class="inline-flex flex-col items-center leading-none" title="Mastercard">
+          <svg class="w-9 h-6" viewBox="0 0 36 22" fill="none">
+            <circle cx="13" cy="11" r="9.5" fill="#EB001B"/>
+            <circle cx="23" cy="11" r="9.5" fill="#F79E1B" fill-opacity="0.9"/>
+          </svg>
+          <span class="text-[7px] text-slate-400 tracking-wide -mt-0.5">mastercard</span>
+        </div>
+
+        <!-- 4. VISA -->
+        <div class="inline-flex items-center" title="VISA">
+          <span class="font-display font-black italic text-white text-[16px] tracking-wider">VISA</span>
+        </div>
+
+        <!-- 5. OPay -->
+        <div class="inline-flex items-center gap-0.5" title="OPay">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="8" stroke="#1DCF9F" stroke-width="4"/>
+            <circle cx="12" cy="12" r="2.2" fill="#091426"/>
+          </svg>
+          <span class="font-extrabold text-white text-[14px] tracking-tight">Pay</span>
+        </div>
+
+        <!-- 6. PalmPay -->
+        <div class="inline-flex items-center gap-1.5" title="PalmPay">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="#7C3AED"/>
+            <path d="M9 17V7H13.2C15.1 7 16.3 8.1 16.3 9.9C16.3 11.7 15.1 12.8 13.2 12.8H11.3V17H9Z" fill="#FFFFFF"/>
+          </svg>
+          <span class="font-extrabold text-white text-[13.5px] tracking-tight">PalmPay</span>
+        </div>
+
+        <!-- 7. Bank Transfer -->
+        <div class="inline-flex items-center gap-1.5" title="Bank Transfer">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M2 18h20M12 3l9 5H3l9-5z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="leading-none text-[9.5px] font-bold text-white">
+            <div>Bank</div>
+            <div class="text-slate-300 font-semibold">Transfer</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="mt-6 text-center text-[11px] text-slate-500">
+        © 2026 Mandela Daily Pools Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MOBILE FLOATING BETSLIP BAR ==================== -->
+  <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-[#0b1628] text-white border-t border-slate-700 px-4 py-2.5 flex items-center justify-between shadow-2xl">
+    <div class="tabular-nums">
+      <div class="text-[12px] font-extrabold flex items-center gap-1.5">
+        <span id="mobile-picks-count" class="px-2 py-0.5 rounded-full bg-[#10b981] text-white text-[10px]">5 Picks</span>
+        <span id="mobile-lines-text">10 Lines (Perm)</span>
+      </div>
+      <div class="text-[11px] text-slate-300 mt-0.5">
+        Stake: <strong id="mobile-stake-text" class="text-[#eab308]">₦6,000</strong>
+      </div>
+    </div>
+    <button onclick="scrollToSection('betslip-panel')" class="px-4 py-2 rounded-lg bg-[#10b981] hover:bg-[#059669] text-white font-extrabold text-[12px]">
+      Open Slip ↑
+    </button>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Bet Ticket Modal -->
+  <div id="ticket-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="bg-[#0b1628] text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-full bg-[#10b981] flex items-center justify-center text-white font-black text-sm">✓</span>
+          <div>
+            <h3 class="text-[14px] font-extrabold">Bet Placed Successfully!</h3>
+            <p class="text-[11px] text-slate-400">Mandela Daily Pools • Coupon #42</p>
+          </div>
+        </div>
+        <button onclick="closeModal('ticket-modal')" class="text-slate-400 hover:text-white text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <div class="p-5 space-y-2.5 text-[12px] tabular-nums">
+        <div class="flex justify-between py-1.5 border-b border-slate-100">
+          <span class="text-slate-500">Ticket ID</span>
+          <strong id="modal-ticket-id" class="font-mono text-[#0b1628]">MDP-2026-88412</strong>
+        </div>
+        <div class="flex justify-between py-1.5 border-b border-slate-100">
+          <span class="text-slate-500">Booking Code</span>
+          <strong id="modal-booking-code" class="font-mono text-[#059669]">MND-5X49P</strong>
+        </div>
+        <div class="flex justify-between py-1.5 border-b border-slate-100">
+          <span class="text-slate-500">Selections</span>
+          <strong id="modal-selections" class="text-[#0b1628] text-right">01, 03, 05, 07, 09</strong>
+        </div>
+        <div class="flex justify-between py-1.5 border-b border-slate-100">
+          <span class="text-slate-500">Mode &amp; Lines</span>
+          <strong id="modal-mode" class="text-[#0b1628]">Perm 3 from 5 (10 Lines)</strong>
+        </div>
+        <div class="flex justify-between py-1.5 border-b border-slate-100">
+          <span class="text-slate-500">Duration</span>
+          <strong id="modal-duration" class="text-[#0b1628]">6 Days (Retain)</strong>
+        </div>
+        <div class="flex justify-between py-1.5">
+          <span class="text-slate-600 font-bold">Total Stake Paid</span>
+          <strong id="modal-stake" class="text-[16px] font-black text-[#059669]">₦6,000</strong>
+        </div>
+        <div class="grid grid-cols-2 gap-2 pt-2">
+          <button onclick="copyBookingCode()" class="py-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 font-bold text-[#0b1628] cursor-pointer">Copy Code</button>
+          <button onclick="window.print()" class="py-2.5 rounded-lg bg-[#0b1628] hover:bg-slate-800 font-bold text-white cursor-pointer">Print Ticket</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Part A/B Rules Modal -->
+  <div id="rules-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="bg-[#0b1628] text-white px-5 py-4 flex items-center justify-between">
+        <h3 class="text-[14px] font-extrabold">Mandela Daily Pools — Part A / Part B Guide</h3>
+        <button onclick="closeModal('rules-modal')" class="text-slate-400 hover:text-white text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <div class="p-5 space-y-4 text-[12px] text-slate-700 leading-relaxed max-h-[75vh] overflow-y-auto">
+        <div class="p-3 rounded-lg bg-[#fffbeb] border border-[#eab308] text-[#0b1628] font-semibold">
+          Sort all winning draw numbers on the 1–49 coupon in ascending order. Check the <strong>6th drawn number</strong>:
+          <ul class="list-disc pl-5 mt-1 space-y-0.5">
+            <li>If the 6th draw is <strong>EVEN</strong> → <strong>PART B</strong> applies.</li>
+            <li>If the 6th draw is <strong>ODD</strong> → <strong>PART A</strong> applies.</li>
+          </ul>
+        </div>
+        <table class="w-full border border-slate-200 text-left tabular-nums">
+          <thead class="bg-slate-100 text-[11px] font-bold text-[#0b1628]">
+            <tr>
+              <th class="p-2 border-b">Total Draws on Coupon</th>
+              <th class="p-2 border-b">Part A (6th Odd)</th>
+              <th class="p-2 border-b">Part B (6th Even)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="p-2 font-semibold">1 – 12 Draws</td><td class="p-2 text-[#059669] font-bold">40 to 1</td><td class="p-2 text-[#059669] font-bold">40 to 1</td></tr>
+            <tr><td class="p-2 font-semibold">13 – 14 Draws</td><td class="p-2 font-bold">20 to 1</td><td class="p-2 text-[#059669] font-bold">40 to 1</td></tr>
+            <tr><td class="p-2 font-semibold">15 – 17 Draws</td><td class="p-2 font-bold">10 to 1</td><td class="p-2 font-bold">20 to 1</td></tr>
+            <tr><td class="p-2 font-semibold">18+ Draws</td><td class="p-2 text-slate-500">10 to 1</td><td class="p-2 font-bold">10 to 1</td></tr>
+          </tbody>
+        </table>
+        <div class="font-mono bg-slate-100 p-2.5 rounded text-[11px] text-[#0b1628]">
+          Payout = Winning Lines C(k,3) × Stake per Line × Active Odds
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="bg-[#0b1628] text-white px-5 py-4 flex items-center justify-between">
+        <h3 id="auth-modal-title" class="text-[14px] font-extrabold">Login to Mandela Pools</h3>
+        <button onclick="closeModal('auth-modal')" class="text-slate-400 hover:text-white text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <form onsubmit="handleModalAuth(event)" class="p-5 space-y-3 text-[12px]">
+        <div>
+          <label class="block font-bold text-slate-600 mb-1">Mobile Number</label>
+          <div class="flex items-center border border-slate-300 rounded-md overflow-hidden h-9">
+            <span class="px-2.5 h-full bg-slate-100 text-slate-600 font-bold flex items-center border-r border-slate-300">+234</span>
+            <input type="tel" required placeholder="803 123 4567" class="w-full h-full px-2.5 focus:outline-none" />
+          </div>
+        </div>
+        <div>
+          <label class="block font-bold text-slate-600 mb-1">Password</label>
+          <input type="password" required placeholder="••••••••" class="w-full h-9 px-2.5 border border-slate-300 rounded-md focus:outline-none focus:border-[#10b981]" />
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-lg bg-[#10b981] hover:bg-[#059669] text-white font-extrabold cursor-pointer">
+          Continue (Demo)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-16 lg:bottom-5 right-4 z-50 space-y-2 max-w-xs w-full pointer-events-none"></div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ---------- 1. OFFICIAL CLUB LOGOS (PNG) + BESPOKE HERALDIC SVG SHIELDS ----------
+    const OFFICIAL_LOGOS = {
+      'Arsenal': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4us2nCgl6kgZc0t3hpW75Q_500x500.png',
+      'Manchester City': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/z44l-a0W1v5FmgPnemV6Xw_500x500.png',
+      'Chelsea': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/fhBITrIlbQxhVB6IjxUO6Q_500x500.png',
+      'Liverpool': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_500x500.png',
+      'Real Madrid': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Th4fAVAZeCJWRcKoLW7koA_500x500.png',
+      'Atletico Madrid': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/pEqmA7CL-VRo4Llq3rwIPA_500x500.png',
+      'Juventus': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Y5vu3UZBApWMe4i66MimpA_500x500.png',
+      'AC Milan': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/0E1JciuKLW0EbG48I5cFRQ_500x500.png',
+      'Udinese': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/92Aw_iasBENKmzvdpbTpHQ_500x500.png',
+      'Verona': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Y23PEIJgTvK3Qpm9il1MGA_500x500.png',
+      'Tottenham': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/k3Q_mKE98Dnohrcea0JFgQ_500x500.png',
+      'Newcastle': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/96CcNNQ0AYDAbssP0V9LuQ_500x500.png',
+      'Man United': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/udQ6ns69PctCv143h-GeYw_500x500.png',
+      'Aston Villa': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/uyNNelfnFvCEnsLrUL-j2Q_500x500.png',
+      'Brighton': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/EKIe0e-ZIphOcfQAwsuEEQ_500x500.png',
+      'Everton': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/C3J47ea36cMBc4XPbp9aaA_500x500.png',
+      'Fulham': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Gh7_5p3n364p4vxeM8FhNg_500x500.png',
+      'Brentford': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_500x500.png',
+      'Crystal Palace': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/8piQOzndGmApKYTcvyN9vA_500x500.png',
+      'Bournemouth': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IcOt-hrK04B-RlRwI3R0yA_500x500.png',
+      'Nottm Forest': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Zr6FbE-8pDH7UBpWCO8U9A_500x500.png',
+      'Leeds United': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/5dqfOKpjjW6EwTAx_FysKQ_500x500.png',
+      'Sunderland': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CQFeTfHrtxqgr3VKWtTwfA_500x500.png',
+      'Ipswich': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/56vquJBk5U16Dng7txLXCw_500x500.png',
+      'Barcelona': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/paYnEE8hcrP96neHRNofhQ_500x500.png',
+      'Sevilla': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/hCTs5EX3WjCMC5Jl3QE4Rw_500x500.png',
+      'Valencia': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QPbjvDwI_0Wuu4tCS2O6uw_500x500.png',
+      'Getafe': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/1UDHZMdKZD15W5gus7dJyg_500x500.png',
+      'Inter Milan': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/l2-icwsMhIvsbRw8AwC1yg_500x500.png',
+      'AS Roma': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/BQdP4jUBFJfG7U_JBsFIMg_500x500.png',
+      'Napoli': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ueX_32AIja-hLmJSHpUuFg_500x500.png',
+      'Lazio': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VCmS5WyitnqY3ECAr0UYGw_500x500.png',
+      'Atalanta': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/aRlyKnUTdE3GoCZaofdwvg_500x500.png',
+      'Fiorentina': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/h-HS2cEVCwMJZFSlwYeWmA_500x500.png',
+      'Bologna': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WnKdNmw06v2lz7HjhqPRPw_500x500.png',
+      'Torino': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/ovE3HSEx4GWXkW8GU7KVhA_500x500.png',
+      'Cagliari': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/e9XfySyGdfyJ4UzEkYwENw_500x500.png',
+      'Genoa': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/85QkdgIOpAt-_EuQ9mKTPg_500x500.png',
+      'Parma': 'https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Pr7ZXZlx34eEXdUMTkLvkw_500x500.png'
+    };
+
+    const SAUDI_SHIELDS = {
+      'Al Hada': ['#15803d', '#eab308', 'AH'],
+      'Jerash FC': ['#1d4ed8', '#facc15', 'JF'],
+      'Al Nojoom': ['#0f766e', '#fde047', 'AN'],
+      'Al Sharq': ['#b91c1c', '#fbbf24', 'AS'],
+      'Al Kawkab': ['#1e3a8a', '#38bdf8', 'AK'],
+      'Al Shoulla': ['#166534', '#facc15', 'SH'],
+      'Jubbah': ['#7c2d12', '#fbbf24', 'JB'],
+      'Al Rawdhah': ['#047857', '#a7f3d0', 'AR'],
+      'Najran': ['#991b1b', '#fef08a', 'NJ'],
+      'Qilwah': ['#4338ca', '#facc15', 'QL'],
+      'Al Hadaq': ['#0e7490', '#f59e0b', 'HQ'],
+      'Al Diriyah': ['#7f1d1d', '#eab308', 'AD'],
+      'Al Makab': ['#1e40af', '#fde047', 'AM'],
+      'Al Jabalain': ['#6b21a8', '#facc15', 'AJ'],
+      'Al Taraji': ['#0369a1', '#fbbf24', 'AT'],
+      'Al Safa': ['#065f46', '#facc15', 'SF'],
+      'Al Qaisumah': ['#9f1239', '#fde047', 'AQ'],
+      'Al Kholood': ['#14532d', '#f59e0b', 'KH']
+    };
+
+    function makeShieldSVG(name) {
+      const [c1, c2, abbr] = SAUDI_SHIELDS[name] || ['#1e293b', '#eab308', name.slice(0, 2).toUpperCase()];
+      return `<svg class="w-5 h-5 shrink-0 drop-shadow-sm" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L4 5.2V11.8C4 16.8 7.3 20.8 12 22.5C16.7 20.8 20 16.8 20 11.8V5.2L12 2Z" fill="${c1}" stroke="${c2}" stroke-width="1.4"/>
+        <path d="M12 3.2L18.8 6V11.8C18.8 15.9 16.1 19.4 12 21V3.2Z" fill="#ffffff" fill-opacity="0.14"/>
+        <text x="12" y="14.5" text-anchor="middle" fill="#ffffff" font-size="6.8" font-weight="800" font-family="Inter,sans-serif">${abbr}</text>
+      </svg>`;
+    }
+
+    function renderTeamCrest(name) {
+      const url = OFFICIAL_LOGOS[name];
+      if (url) {
+        return `<img src="${url}" alt="${name}" loading="lazy" onerror="this.outerHTML=makeShieldSVG('${name.replace(/'/g, "\\'")}')" class="w-5 h-5 object-contain shrink-0 drop-shadow-sm" />`;
+      }
+      return makeShieldSVG(name);
+    }
+
+    // ---------- 2. 49 FIXTURES DATA ----------
+    const FIXTURES = [
+      // Exact Matches 01-15 from mockup
+      { no: 1,  id: '39480', time: '12:30', home: 'Al Hada', away: 'Jerash FC', league: 'Saudi Div 2' },
+      { no: 2,  id: '11930', time: '12:55', home: 'Al Nojoom', away: 'Al Sharq', league: 'Saudi Div 2' },
+      { no: 3,  id: '10430', time: '13:10', home: 'Arsenal', away: 'Manchester City', league: 'Premier League' },
+      { no: 4,  id: '22105', time: '13:30', home: 'Al Kawkab', away: 'Al Shoulla', league: 'Saudi Div 2' },
+      { no: 5,  id: '17765', time: '13:45', home: 'Chelsea', away: 'Liverpool', league: 'Premier League' },
+      { no: 6,  id: '11113', time: '14:00', home: 'Real Madrid', away: 'Atletico Madrid', league: 'La Liga' },
+      { no: 7,  id: '13245', time: '14:15', home: 'Jubbah', away: 'Al Rawdhah', league: 'Saudi Div 2' },
+      { no: 8,  id: '18764', time: '14:30', home: 'Najran', away: 'Qilwah', league: 'Saudi Div 2' },
+      { no: 9,  id: '20451', time: '15:00', home: 'Juventus', away: 'AC Milan', league: 'Serie A' },
+      { no: 10, id: '12905', time: '15:10', home: 'Al Hadaq', away: 'Al Diriyah', league: 'Saudi Div 2' },
+      { no: 11, id: '15715', time: '15:15', home: 'Al Makab', away: 'Al Jabalain', league: 'Saudi Div 2' },
+      { no: 12, id: '22664', time: '15:25', home: 'Al Taraji', away: 'Al Safa', league: 'Saudi Div 2' },
+      { no: 13, id: '19484', time: '15:30', home: 'Udinese', away: 'Verona', league: 'Serie A' },
+      { no: 14, id: '24102', time: '15:45', home: 'Al Qaisumah', away: 'Al Kholood', league: 'Saudi Div 2' },
+      { no: 15, id: '25114', time: '16:00', home: 'Tottenham', away: 'Newcastle', league: 'Premier League' },
+      // Matches 16-30 (distinct real clubs with official crests)
+      { no: 16, id: '26011', time: '15:00', home: 'Man United', away: 'Aston Villa', league: 'Premier League' },
+      { no: 17, id: '26018', time: '15:00', home: 'Brighton', away: 'Everton', league: 'Premier League' },
+      { no: 18, id: '26024', time: '15:00', home: 'Fulham', away: 'Brentford', league: 'Premier League' },
+      { no: 19, id: '26031', time: '15:00', home: 'Crystal Palace', away: 'Bournemouth', league: 'Premier League' },
+      { no: 20, id: '26045', time: '15:00', home: 'Nottm Forest', away: 'Leeds United', league: 'Premier League' },
+      { no: 21, id: '26052', time: '15:15', home: 'Barcelona', away: 'Sevilla', league: 'La Liga' },
+      { no: 22, id: '26060', time: '15:30', home: 'Valencia', away: 'Getafe', league: 'La Liga' },
+      { no: 23, id: '26074', time: '15:30', home: 'Inter Milan', away: 'AS Roma', league: 'Serie A' },
+      { no: 24, id: '26081', time: '15:45', home: 'Napoli', away: 'Lazio', league: 'Serie A' },
+      { no: 25, id: '26093', time: '16:00', home: 'Atalanta', away: 'Fiorentina', league: 'Serie A' },
+      { no: 26, id: '26104', time: '16:00', home: 'Bologna', away: 'Torino', league: 'Serie A' },
+      { no: 27, id: '26112', time: '16:15', home: 'Cagliari', away: 'Genoa', league: 'Serie A' },
+      { no: 28, id: '26120', time: '16:30', home: 'Sunderland', away: 'Ipswich', league: 'Premier League' },
+      { no: 29, id: '26133', time: '16:45', home: 'Parma', away: 'Udinese', league: 'Serie A' },
+      { no: 30, id: '26149', time: '17:00', home: 'Al Hada', away: 'Al Nojoom', league: 'Saudi Div 2' },
+      // Matches 31-49
+      { no: 31, id: '26155', time: '17:00', home: 'Arsenal', away: 'Chelsea', league: 'Premier League' },
+      { no: 32, id: '26162', time: '17:15', home: 'Liverpool', away: 'Tottenham', league: 'Premier League' },
+      { no: 33, id: '26170', time: '17:30', home: 'Manchester City', away: 'Newcastle', league: 'Premier League' },
+      { no: 34, id: '26181', time: '17:30', home: 'Real Madrid', away: 'Barcelona', league: 'La Liga' },
+      { no: 35, id: '26194', time: '17:45', home: 'Atletico Madrid', away: 'Sevilla', league: 'La Liga' },
+      { no: 36, id: '26203', time: '18:00', home: 'AC Milan', away: 'Inter Milan', league: 'Serie A' },
+      { no: 37, id: '26211', time: '18:00', home: 'Juventus', away: 'Napoli', league: 'Serie A' },
+      { no: 38, id: '26225', time: '18:15', home: 'AS Roma', away: 'Lazio', league: 'Serie A' },
+      { no: 39, id: '26238', time: '18:30', home: 'Aston Villa', away: 'Brighton', league: 'Premier League' },
+      { no: 40, id: '26244', time: '18:30', home: 'Everton', away: 'Fulham', league: 'Premier League' },
+      { no: 41, id: '26259', time: '18:45', home: 'Brentford', away: 'Crystal Palace', league: 'Premier League' },
+      { no: 42, id: '26263', time: '19:00', home: 'Bournemouth', away: 'Nottm Forest', league: 'Premier League' },
+      { no: 43, id: '26277', time: '19:00', home: 'Fiorentina', away: 'Bologna', league: 'Serie A' },
+      { no: 44, id: '26281', time: '19:15', home: 'Torino', away: 'Cagliari', league: 'Serie A' },
+      { no: 45, id: '26295', time: '19:30', home: 'Genoa', away: 'Parma', league: 'Serie A' },
+      { no: 46, id: '26302', time: '19:45', home: 'Valencia', away: 'Atletico Madrid', league: 'La Liga' },
+      { no: 47, id: '26318', time: '20:00', home: 'Getafe', away: 'Real Madrid', league: 'La Liga' },
+      { no: 48, id: '26324', time: '20:00', home: 'Leeds United', away: 'Sunderland', league: 'Premier League' },
+      { no: 49, id: '26339', time: '20:15', home: 'Al Sharq', away: 'Al Kawkab', league: 'Saudi Div 2' }
+    ];
+
+    // ---------- 3. HERO CAROUSEL ----------
+    const HERO_SLIDES = [
+      'https://ssl.gstatic.com/onebox/media/sports/videos/vita/3pOVTE373vBAlVX6_768x432.jpg',
+      'https://ssl.gstatic.com/onebox/media/sports/videos/vita/X8pvgIMIanMWMyxo_768x432.jpg',
+      'https://ssl.gstatic.com/onebox/media/sports/videos/vita/xK5Rcu7sG1D_cX-i_768x432.jpg'
+    ];
+    let currentHeroSlide = 0;
+
+    function setHeroSlide(idx) {
+      currentHeroSlide = idx % HERO_SLIDES.length;
+      const img = document.getElementById('hero-slide-img');
+      img.style.opacity = '0.3';
+      setTimeout(() => {
+        img.src = HERO_SLIDES[currentHeroSlide];
+        img.style.opacity = '1';
+      }, 180);
+      const dots = document.querySelectorAll('#hero-dots button');
+      dots.forEach((d, i) => {
+        d.className = (i % 3 === currentHeroSlide && i < 3)
+          ? 'w-2 h-2 rounded-full bg-white transition-all cursor-pointer'
+          : 'w-1.5 h-1.5 rounded-full bg-white/45 hover:bg-white/80 transition-all cursor-pointer';
+      });
+    }
+    setInterval(() => setHeroSlide((currentHeroSlide + 1) % HERO_SLIDES.length), 6500);
+
+    // ---------- 4. COUNTRY FLAGS FOR LEAGUE TABS ----------
+    const LEAGUE_TABS = [
+      { key: 'All', label: 'All Leagues', flag: '' },
+      {
+        key: 'Saudi Div 2',
+        label: 'Saudi Arabia Second Division',
+        flag: `<svg class="w-4 h-3 rounded-[1px] shrink-0" viewBox="0 0 24 16"><rect width="24" height="16" fill="#006C35"/><path d="M5 10.5h14M7 7.5h10" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg>`
+      },
+      {
+        key: 'Premier League',
+        label: 'English Premier League',
+        flag: `<svg class="w-4 h-3 rounded-[1px] border border-slate-200 shrink-0" viewBox="0 0 24 16"><rect width="24" height="16" fill="#fff"/><path d="M12 0v16M0 8h24" stroke="#CE1124" stroke-width="3"/></svg>`
+      },
+      {
+        key: 'La Liga',
+        label: 'Spanish La Liga',
+        flag: `<svg class="w-4 h-3 rounded-[1px] shrink-0" viewBox="0 0 24 16"><rect width="24" height="4" fill="#AA151B"/><rect y="4" width="24" height="8" fill="#F1BF00"/><rect y="12" width="24" height="4" fill="#AA151B"/></svg>`
+      },
+      {
+        key: 'Serie A',
+        label: 'Italian Serie A',
+        flag: `<svg class="w-4 h-3 rounded-[1px] shrink-0" viewBox="0 0 24 16"><rect width="8" height="16" fill="#009246"/><rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#CE2B37"/></svg>`
+      }
+    ];
+
+    // ---------- 5. STATE ----------
+    let selectedMatches = [1, 3, 5, 7, 9];
+    let currentLeague = 'All';
+    let currentView = 'list';
+    let showAllSecondary = false;
+    let retainDays = 6;
+    let calcParity = 'even';
+    const savedCodes = {
+      'MND-5X49P': [1, 3, 5, 7, 9],
+      'MND-NAP03': [3, 5, 6],
+      'MND-PERM7': [1, 3, 5, 6, 9, 15, 21]
+    };
+
+    // ---------- 6. MATH & FORMATTERS ----------
+    function nCr(n, r) {
+      if (n < r || r < 0) return 0;
+      if (r === 0 || n === r) return 1;
+      let res = 1;
+      for (let i = 1; i <= r; i++) res = (res * (n - i + 1)) / i;
+      return Math.round(res);
+    }
+    function pad2(n) { return String(n).padStart(2, '0'); }
+    function formatNaira(num) { return '₦' + Math.round(num).toLocaleString('en-NG'); }
+
+    // ---------- 7. COUNTDOWN ----------
+    let countdownSeconds = 4 * 3600 + 18 * 60 + 42;
+    function tickCountdown() {
+      if (countdownSeconds > 0) countdownSeconds--;
+      const h = Math.floor(countdownSeconds / 3600);
+      const m = Math.floor((countdownSeconds % 3600) / 60);
+      const s = countdownSeconds % 60;
+      document.getElementById('coupon-countdown').textContent = `${pad2(h)}h : ${pad2(m)}m : ${pad2(s)}s`;
+    }
+    setInterval(tickCountdown, 1000);
+
+    // ---------- 8. RENDER LEAGUE TABS & FIXTURES ----------
+    function renderLeagueTabs() {
+      const html = LEAGUE_TABS.map(t => {
+        const active = t.key === currentLeague;
+        return `<button onclick="filterByLeague('${t.key}')" class="inline-flex items-center gap-1.5 py-2.5 whitespace-nowrap border-b-2 transition-colors cursor-pointer ${
+          active ? 'border-[#10b981] text-[#0b1628] font-bold' : 'border-transparent text-slate-500 hover:text-[#0b1628] font-medium'
+        }">${t.flag}<span>${t.label}</span></button>`;
+      }).join('');
+      document.getElementById('league-tabs-primary').innerHTML = html;
+      document.getElementById('league-tabs-secondary').innerHTML = html;
+      document.getElementById('league-select').value = currentLeague;
+    }
+
+    function filterByLeague(league) {
+      currentLeague = league;
+      renderLeagueTabs();
+      renderFixtures();
+    }
+
+    function buildFixtureRow(f) {
+      const sel = selectedMatches.includes(f.no);
+      return `
+        <tr class="${sel ? 'row-selected' : 'bg-white hover:bg-slate-50'} transition-colors h-[36px]">
+          <td class="py-1.5 pl-3.5 pr-1.5 font-bold ${sel ? 'text-white' : 'text-slate-700'}">${pad2(f.no)}</td>
+          <td class="py-1.5 px-1.5 hidden sm:table-cell text-[11px] ${sel ? 'text-emerald-100' : 'text-slate-400'}">ID: ${f.id}</td>
+          <td class="py-1.5 px-1.5 text-[11.5px] ${sel ? 'text-emerald-50' : 'text-slate-500'}">${f.time}</td>
+          <td class="py-1.5 px-2">
+            <div class="grid grid-cols-[1fr_20px_22px_20px_1fr] items-center gap-1.5">
+              <span class="text-right font-semibold truncate ${sel ? 'text-white' : 'text-[#0b1628]'}">${f.home}</span>
+              <div class="flex justify-center">${renderTeamCrest(f.home)}</div>
+              <span class="text-center text-[10.5px] font-medium ${sel ? 'text-emerald-100' : 'text-slate-400'}">vs</span>
+              <div class="flex justify-center">${renderTeamCrest(f.away)}</div>
+              <span class="text-left font-semibold truncate ${sel ? 'text-white' : 'text-[#0b1628]'}">${f.away}</span>
+            </div>
+          </td>
+          <td class="py-1.5 px-2 hidden md:table-cell text-[11px] truncate ${sel ? 'text-emerald-50' : 'text-slate-500'}">${f.league}</td>
+          <td class="py-1.5 pl-2 pr-3.5 text-right">
+            <button onclick="toggleMatch(${f.no})" class="px-2.5 py-1 rounded-md text-[10.5px] font-extrabold transition-all cursor-pointer whitespace-nowrap ${
+              sel
+                ? 'bg-white/15 border border-white/75 text-white hover:bg-white/25'
+                : 'bg-white border border-slate-300 text-[#0b1628] hover:border-[#10b981] hover:text-[#059669]'
+            }">
+              ${sel ? 'DRAW 40:1 &nbsp;✓ SELECTED' : 'DRAW 40:1'}
+            </button>
+          </td>
+        </tr>
+      `;
+    }
+
+    function renderFixtures() {
+      const query = document.getElementById('fixture-search').value.trim().toLowerCase();
+      const sortBy = document.getElementById('sort-select').value;
+
+      let filtered = FIXTURES.filter(f => {
+        const matchLeague = currentLeague === 'All' || f.league === currentLeague;
+        const matchQuery = !query ||
+          f.home.toLowerCase().includes(query) ||
+          f.away.toLowerCase().includes(query) ||
+          pad2(f.no).includes(query) ||
+          String(f.no) === query;
+        return matchLeague && matchQuery;
+      });
+
+      if (sortBy === 'time') {
+        filtered = [...filtered].sort((a, b) => a.time.localeCompare(b.time));
+      } else if (sortBy === 'selected') {
+        filtered = [...filtered].sort((a, b) => (selectedMatches.includes(b.no) ? 1 : 0) - (selectedMatches.includes(a.no) ? 1 : 0));
+      }
+
+      const primary = filtered.filter(f => f.no <= 15);
+      const secondaryAll = filtered.filter(f => f.no > 15);
+      const secondaryVisible = showAllSecondary ? secondaryAll : secondaryAll.slice(0, 15);
+
+      document.getElementById('fixtures-body-primary').innerHTML = primary.length
+        ? primary.map(buildFixtureRow).join('')
+        : `<tr><td colspan="6" class="py-6 text-center text-slate-400">No matches in 01–15 match your filter.</td></tr>`;
+
+      const secondaryCard = document.getElementById('fixture-secondary-card');
+      if (currentView === 'grid') {
+        secondaryCard.classList.add('hidden');
+      } else {
+        secondaryCard.classList.remove('hidden');
+        document.getElementById('fixtures-body-secondary').innerHTML = secondaryVisible.length
+          ? secondaryVisible.map(buildFixtureRow).join('')
+          : `<tr><td colspan="6" class="py-6 text-center text-slate-400">No matches in 16–49 match your filter.</td></tr>`;
+
+        document.getElementById('secondary-count-badge').textContent =
+          showAllSecondary ? `Showing all ${secondaryAll.length} matches` : `Showing ${secondaryVisible.length} of ${secondaryAll.length}`;
+        const toggleBtn = document.getElementById('toggle-all-fixtures-btn');
+        if (secondaryAll.length <= 15) {
+          toggleBtn.classList.add('hidden');
+        } else {
+          toggleBtn.classList.remove('hidden');
+          toggleBtn.textContent = showAllSecondary ? 'Show Fewer Fixtures (16–30)' : 'View All 49 Fixtures';
+        }
+      }
+
+      renderNumberGrid();
+    }
+
+    function renderNumberGrid() {
+      document.getElementById('number-grid-container').innerHTML = FIXTURES.map(f => {
+        const sel = selectedMatches.includes(f.no);
+        return `
+          <button
+            onclick="toggleMatch(${f.no})"
+            onmouseenter="previewGridMatch(${f.no})"
+            class="h-11 rounded-lg font-mono font-extrabold text-[13px] border transition-all cursor-pointer ${
+              sel
+                ? 'bg-[#10b981] border-[#059669] text-white shadow-sm'
+                : 'bg-white border-slate-200 text-[#0b1628] hover:border-[#10b981] hover:bg-emerald-50'
+            }">
+            ${pad2(f.no)}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function previewGridMatch(no) {
+      const f = FIXTURES.find(x => x.no === no);
+      if (f) {
+        document.getElementById('grid-hover-info').textContent = `#${pad2(f.no)}: ${f.home} vs ${f.away} (${f.league} • ${f.time})`;
+      }
+    }
+
+    function setFixtureView(view) {
+      currentView = view;
+      const listView = document.getElementById('fixture-list-view');
+      const gridView = document.getElementById('fixture-grid-view');
+      const btnList = document.getElementById('btn-view-list');
+      const btnGrid = document.getElementById('btn-view-grid');
+
+      if (view === 'list') {
+        listView.classList.remove('hidden');
+        gridView.classList.add('hidden');
+        btnList.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-bold bg-[#10b981] text-white shadow-sm cursor-pointer';
+        btnGrid.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 cursor-pointer';
+      } else {
+        listView.classList.add('hidden');
+        gridView.classList.remove('hidden');
+        btnGrid.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-bold bg-[#10b981] text-white shadow-sm cursor-pointer';
+        btnList.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-[11.5px] font-semibold bg-white border border-slate-200 text-slate-700 hover:border-slate-300 cursor-pointer';
+      }
+      renderFixtures();
+    }
+
+    function toggleAllFixtures() {
+      showAllSecondary = !showAllSecondary;
+      renderFixtures();
+    }
+
+    // ---------- 9. SELECTION & BETSLIP ----------
+    function toggleMatch(no) {
+      const idx = selectedMatches.indexOf(no);
+      if (idx > -1) {
+        selectedMatches.splice(idx, 1);
+      } else {
+        if (selectedMatches.length >= 10) {
+          showToast('Maximum 10 selections allowed (Perm 3 from 10 = 120 lines).', 'error');
+          return;
+        }
+        selectedMatches.push(no);
+        selectedMatches.sort((a, b) => a - b);
+      }
+      renderFixtures();
+      updateBetslip();
+    }
+
+    function clearSelections() {
+      selectedMatches = [];
+      renderFixtures();
+      updateBetslip();
+    }
+
+    function setRetainDays(days) {
+      retainDays = days;
+      [1, 6, 12].forEach(d => {
+        const el = document.getElementById(`retain-${d}`);
+        el.className = (d === days)
+          ? 'py-1.5 rounded-md border border-[#10b981] bg-emerald-50 text-[#059669] text-[11px] font-extrabold transition-all cursor-pointer'
+          : 'py-1.5 rounded-md border border-slate-200 bg-white text-slate-600 hover:border-slate-300 text-[11px] font-bold transition-all cursor-pointer';
+      });
+      updateBetslip();
+    }
+
+    function updateBetslip() {
+      const n = selectedMatches.length;
+      const lines = n >= 3 ? nCr(n, 3) : 0;
+      const stakePerLine = Math.max(0, Number(document.getElementById('stake-input').value) || 0);
+      const totalStake = lines * stakePerLine * retainDays;
+      const estReturn = totalStake * 40;
+
+      // Selection bar
+      const summaryEl = document.getElementById('selection-summary-line');
+      summaryEl.textContent = n > 0
+        ? `${n} Selection${n === 1 ? '' : 's'}: ${selectedMatches.map(pad2).join(', ')}`
+        : '0 Selections — pick at least 3 matches';
+
+      // Permutation radio list
+      const permList = document.getElementById('perm-options-list');
+      const modes = [
+        { count: 3, label: 'NAP (3 Picks — 1 Line)', lines: 1 },
+        { count: 4, label: 'Perm 3 from 4 (4 Lines)', lines: 4 },
+        { count: Math.max(5, n), label: `Perm 3 from ${Math.max(5, n)} (${nCr(Math.max(5, n), 3)} Lines)`, lines: nCr(Math.max(5, n), 3) }
+      ];
+      permList.innerHTML = modes.map(m => {
+        const active = n === m.count;
+        return `
+          <div class="flex items-center justify-between">
+            <label class="inline-flex items-center gap-2 ${active ? 'font-bold text-[#0b1628]' : 'text-slate-500'}">
+              <span class="w-3.5 h-3.5 rounded-full border flex items-center justify-center ${active ? 'border-[#10b981]' : 'border-slate-300'}">
+                ${active ? '<span class="w-2 h-2 rounded-full bg-[#10b981]"></span>' : ''}
+              </span>
+              <span>${m.label}</span>
+            </label>
+            ${active ? `<span class="px-2 py-0.5 rounded-full bg-[#f59e0b] text-[#0b1628] text-[10px] font-extrabold">${m.lines} ${m.lines === 1 ? 'Line' : 'Lines'}</span>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('summary-lines').textContent = `${lines} ${lines === 1 ? 'line' : 'lines'}`;
+      document.getElementById('summary-duration').textContent = retainDays === 1 ? 'Single Day' : `${retainDays} Days (Retain)`;
+      document.getElementById('summary-total-stake').textContent = formatNaira(totalStake);
+      document.getElementById('summary-est-return').textContent = formatNaira(estReturn);
+
+      const btn = document.getElementById('place-bet-btn');
+      btn.disabled = lines === 0 || stakePerLine < 10;
+      btn.textContent = lines > 0 ? `PLACE BET: ${formatNaira(totalStake)}` : 'SELECT AT LEAST 3 PICKS';
+
+      // Mobile bar
+      document.getElementById('mobile-picks-count').textContent = `${n} Picks`;
+      document.getElementById('mobile-lines-text').textContent = `${lines} Lines (${n === 3 ? 'NAP' : 'Perm'})`;
+      document.getElementById('mobile-stake-text').textContent = formatNaira(totalStake);
+
+      // Booking code
+      const code = (n === 5 && selectedMatches.join(',') === '1,3,5,7,9')
+        ? 'MND-5X49P'
+        : (n >= 3 ? `MND-${n}X${pad2(selectedMatches[0])}P` : 'MND-5X49P');
+      document.getElementById('generated-booking-code').textContent = code;
+      if (n >= 3) savedCodes[code] = [...selectedMatches];
+    }
+
+    // ---------- 10. BOOKING CODES ----------
+    function copyBookingCode() {
+      const code = document.getElementById('generated-booking-code').textContent;
+      const ta = document.createElement('textarea');
+      ta.value = code;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(`Booking Code ${code} copied!`, 'success');
+      } catch (e) {
+        showToast(`Booking Code: ${code}`, 'info');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function loadBookingCode() {
+      const val = document.getElementById('load-booking-input').value.trim().toUpperCase();
+      if (savedCodes[val]) {
+        selectedMatches = [...savedCodes[val]];
+        renderFixtures();
+        updateBetslip();
+        showToast(`Loaded ${val} (${selectedMatches.length} picks)!`, 'success');
+      } else {
+        showToast('Try: MND-5X49P, MND-NAP03, or MND-PERM7', 'info');
+      }
+    }
+
+    // ---------- 11. WINNINGS CALCULATOR ----------
+    function switchSlipTab(tab) {
+      const slipPanel = document.getElementById('panel-slip');
+      const calcPanel = document.getElementById('panel-calc');
+      const tabSlip = document.getElementById('tab-slip');
+      const tabCalc = document.getElementById('tab-calc');
+
+      if (tab === 'slip') {
+        slipPanel.classList.remove('hidden');
+        calcPanel.classList.add('hidden');
+        tabSlip.className = 'py-2.5 text-center text-[#059669] border-b-2 border-[#10b981] bg-emerald-50/30 cursor-pointer';
+        tabCalc.className = 'py-2.5 text-center text-slate-500 hover:text-navy-900 border-b-2 border-transparent cursor-pointer';
+      } else {
+        slipPanel.classList.add('hidden');
+        calcPanel.classList.remove('hidden');
+        tabCalc.className = 'py-2.5 text-center text-[#059669] border-b-2 border-[#10b981] bg-emerald-50/30 cursor-pointer';
+        tabSlip.className = 'py-2.5 text-center text-slate-500 hover:text-navy-900 border-b-2 border-transparent cursor-pointer';
+        updateCalculator();
+      }
+    }
+
+    function setCalcParity(p) {
+      calcParity = p;
+      document.getElementById('calc-parity-odd').className = (p === 'odd')
+        ? 'py-1.5 rounded-md border border-[#eab308] bg-amber-50 text-amber-800 font-extrabold text-[11px] cursor-pointer'
+        : 'py-1.5 rounded-md border border-slate-200 bg-white text-slate-600 font-bold text-[11px] cursor-pointer';
+      document.getElementById('calc-parity-even').className = (p === 'even')
+        ? 'py-1.5 rounded-md border border-[#10b981] bg-emerald-50 text-[#059669] font-extrabold text-[11px] cursor-pointer'
+        : 'py-1.5 rounded-md border border-slate-200 bg-white text-slate-600 font-bold text-[11px] cursor-pointer';
+      updateCalculator();
+    }
+
+    function updateCalculator() {
+      const sel = Number(document.getElementById('calc-selections').value);
+      const hitsEl = document.getElementById('calc-hits');
+      const prev = Number(hitsEl.value) || Math.min(4, sel);
+      hitsEl.innerHTML = '';
+      for (let k = 3; k <= sel; k++) {
+        const opt = document.createElement('option');
+        opt.value = k;
+        opt.textContent = `${k} Hits (${nCr(k, 3)} lines)`;
+        if (k === Math.min(prev, sel)) opt.selected = true;
+        hitsEl.appendChild(opt);
+      }
+      const k = Number(hitsEl.value);
+      const totalDraws = Math.max(1, Number(document.getElementById('calc-total-draws').value) || 1);
+      const stake = Math.max(0, Number(document.getElementById('calc-stake').value) || 0);
+
+      let odds = 40;
+      if (calcParity === 'odd') {
+        if (totalDraws <= 12) odds = 40;
+        else if (totalDraws <= 14) odds = 20;
+        else odds = 10;
+      } else {
+        if (totalDraws <= 14) odds = 40;
+        else if (totalDraws <= 17) odds = 20;
+        else odds = 10;
+      }
+
+      const winLines = nCr(k, 3);
+      document.getElementById('calc-win-lines').textContent = `${winLines} ${winLines === 1 ? 'line' : 'lines'}`;
+      document.getElementById('calc-active-odds').textContent = `${calcParity === 'even' ? 'Part B' : 'Part A'} • ${odds} to 1`;
+      document.getElementById('calc-payout').textContent = formatNaira(winLines * stake * odds);
+    }
+
+    // ---------- 12. MODALS, AUTH & UTILS ----------
+    function toggleHeaderPassword() {
+      const inp = document.getElementById('header-password');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    }
+
+    function openTicketModal() {
+      const n = selectedMatches.length;
+      const lines = nCr(n, 3);
+      const stake = Number(document.getElementById('stake-input').value) || 0;
+      const total = lines * stake * retainDays;
+
+      document.getElementById('modal-ticket-id').textContent = 'MDP-2026-' + Math.floor(10000 + Math.random() * 89999);
+      document.getElementById('modal-booking-code').textContent = document.getElementById('generated-booking-code').textContent;
+      document.getElementById('modal-selections').textContent = selectedMatches.map(pad2).join(', ');
+      document.getElementById('modal-mode').textContent = (n === 3 ? 'NAP (3 from 3)' : `Perm 3 from ${n}`) + ` (${lines} Lines)`;
+      document.getElementById('modal-duration').textContent = retainDays === 1 ? 'Single Day' : `${retainDays} Days (Retain)`;
+      document.getElementById('modal-stake').textContent = formatNaira(total);
+      document.getElementById('ticket-modal').classList.remove('hidden');
+    }
+
+    function openRulesModal() { document.getElementById('rules-modal').classList.remove('hidden'); }
+    function openAuthModal(mode) {
+      document.getElementById('auth-modal-title').textContent = mode === 'login' ? 'Login to Mandela Pools' : 'Register — Mandela Pools';
+      document.getElementById('auth-modal').classList.remove('hidden');
+    }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+
+    function handleHeaderLogin(e) {
+      e.preventDefault();
+      const phone = document.getElementById('header-phone').value.trim();
+      showToast(phone ? `Logged in as +234 ${phone} (Demo)` : 'Enter your mobile number to login.', 'success');
+    }
+
+    function handleInstantRegister(e) {
+      e.preventDefault();
+      const phone = document.getElementById('instant-phone').value.trim();
+      showToast(`Account created for +234 ${phone}! Ready to stake.`, 'success');
+      document.getElementById('instant-phone').value = '';
+    }
+
+    function handleModalAuth(e) {
+      e.preventDefault();
+      closeModal('auth-modal');
+      showToast('Signed in successfully! (Demo Mode)', 'success');
+    }
+
+    function scrollToSection(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const cls = {
+        success: 'bg-[#059669] text-white border-emerald-400',
+        error: 'bg-rose-600 text-white border-rose-400',
+        info: 'bg-[#0b1628] text-white border-slate-700'
+      }[type] || 'bg-[#0b1628] text-white border-slate-700';
+      const el = document.createElement('div');
+      el.className = `toast-anim pointer-events-auto px-3.5 py-2.5 rounded-lg border shadow-xl text-[11.5px] font-semibold ${cls}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.2s ease';
+        setTimeout(() => el.remove(), 220);
+      }, 3000);
+    }
+
+    // ---------- 13. INIT ----------
+    renderLeagueTabs();
+    renderFixtures();
+    setRetainDays(6);
+    setCalcParity('even');
+  </script>
+</body>
+</html>
